@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple News</title>
+<meta charset="UTF-8">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+#header {
+    background: #0078D7;
+    color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#header img {
+    width: 30px;
+    height: 30px;
+}
+
+#news {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 10px;
+    padding: 10px;
+}
+
+.card {
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 14px;
+    margin: 10px;
+}
+
+.card p {
+    font-size: 12px;
+    margin: 10px;
+    color: #555;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="header">
+<img src="https://www.apkmirror.com/wp-content/themes/APKMirror/ap_resize/ap_resize.php?src=https%3A%2F%2Fdownloadr2.apkmirror.com%2Fwp-content%2Fuploads%2F2018%2F06%2F5b29eefcc1465.png&w=192&h=192&q=100">
+News
+</div>
+
+<div id="news"></div>
+
+<script>
+
+let data = [
+
+{t:"Tecnología avanzada", d:"La inteligencia artificial sigue creciendo.", i:"https://picsum.photos/600/400?1"},
+{t:"Economía global", d:"Mercados internacionales cambian constantemente.", i:"https://picsum.photos/600/400?2"},
+{t:"Gaming moderno", d:"Los videojuegos alcanzan realismo extremo.", i:"https://picsum.photos/600/400?3"},
+{t:"Exploración espacial", d:"Nuevos telescopios avanzados observan el universo.", i:"https://picsum.photos/600/400?4"},
+{t:"Smartphones", d:"Dispositivos más rápidos y eficientes.", i:"https://picsum.photos/600/400?5"},
+{t:"Internet global", d:"Conectividad más rápida en todo el mundo.", i:"https://picsum.photos/600/400?6"},
+{t:"Educación digital", d:"El aprendizaje online sigue creciendo.", i:"https://picsum.photos/600/400?7"},
+{t:"Ciberseguridad", d:"Nuevas amenazas digitales aparecen.", i:"https://picsum.photos/600/400?8"},
+{t:"Autos eléctricos", d:"La movilidad eléctrica se expande.", i:"https://picsum.photos/600/400?9"},
+{t:"Robótica", d:"Máquinas cada vez más inteligentes.", i:"https://picsum.photos/600/400?10"},
+
+{t:"Salud global", d:"Avances en medicina moderna.", i:"https://picsum.photos/600/400?11"},
+{t:"Redes sociales", d:"Cambios en plataformas digitales.", i:"https://picsum.photos/600/400?12"},
+{t:"Streaming", d:"Nuevas series y contenido digital.", i:"https://picsum.photos/600/400?13"},
+{t:"Inteligencia artificial", d:"IA generativa en crecimiento.", i:"https://picsum.photos/600/400?14"},
+{t:"Clima mundial", d:"Fenómenos climáticos intensos.", i:"https://picsum.photos/600/400?15"},
+{t:"Blockchain", d:"Tecnología descentralizada.", i:"https://picsum.photos/600/400?16"},
+{t:"Startups", d:"Nuevas empresas tecnológicas emergen.", i:"https://picsum.photos/600/400?17"},
+{t:"Videojuegos online", d:"Competencias globales en aumento.", i:"https://picsum.photos/600/400?18"},
+{t:"Realidad virtual", d:"Experiencias inmersivas avanzadas.", i:"https://picsum.photos/600/400?19"},
+{t:"Hardware PC", d:"Componentes más potentes.", i:"https://picsum.photos/600/400?20"},
+
+{t:"Exploración marina", d:"Descubrimientos en océanos profundos.", i:"https://picsum.photos/600/400?21"},
+{t:"Transporte urbano", d:"Ciudades mejoran movilidad.", i:"https://picsum.photos/600/400?22"},
+{t:"IA en medicina", d:"Diagnósticos más precisos.", i:"https://picsum.photos/600/400?23"},
+{t:"Seguridad digital", d:"Protección de datos personales.", i:"https://picsum.photos/600/400?24"},
+{t:"Música digital", d:"Streaming musical global.", i:"https://picsum.photos/600/400?25"},
+{t:"Tecnología militar", d:"Sistemas autónomos avanzados.", i:"https://picsum.photos/600/400?26"},
+{t:"Agricultura moderna", d:"Cultivos inteligentes.", i:"https://picsum.photos/600/400?27"},
+{t:"Astronomía", d:"Nuevos descubrimientos del universo.", i:"https://picsum.photos/600/400?28"},
+{t:"Virus emergentes", d:"Monitoreo global de enfermedades.", i:"https://picsum.photos/600/400?29"},
+{t:"Hantavirus", d:"Autoridades monitorean casos recientes en regiones de América del Sur.", i:"https://picsum.photos/600/400?30"}
+
+];
+
+let container = document.getElementById("news");
+
+data.forEach(n => {
+
+    let card = document.createElement("div");
+    card.className = "card";
+
+    card.innerHTML = `
+        <img src="${n.i}">
+        <h3>${n.t}</h3>
+        <p>${n.d}</p>
+    `;
+
+    container.appendChild(card);
+});
+
+</script>
+
+</body>
+</html>
+text.html
